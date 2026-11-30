@@ -85,7 +85,15 @@ Evaluations that catch wrong answers
 | [Closer](https://closer.vip) | Creator monetization SaaS with Stripe Connect payouts | Next.js, Supabase (RLS), Stripe Connect |
 | [Al Faris](https://alfarisconsultation.com) | Arabic and English legal platform with client, lawyer and admin portals plus mobile apps | Next.js, mobile, full RTL |
 | [ViuLive](https://viulive.com) | Multi-camera live streaming with a director console | Next.js front end |
-| [Codebase Investigator](https://github.com/HabibCodeMage/anwhereagent) | Agent that answers questions about any public GitHub repo, grounded in files and line ranges, with an independent audit from a second model | Next.js, NestJS, Redis, LLM agents |
+
+## Open-Source Projects
+
+| Repo | What it is | Stack |
+|---|---|---|
+| [codebase-investigator-agent](https://github.com/HabibCodeMage/codebase-investigator-agent) | AI agent that answers questions about any public GitHub repo, grounded in files and line ranges, with an independent audit from a second model | Next.js, NestJS, Redis, LLM agents |
+| [realtime-auction-bidding](https://github.com/HabibCodeMage/realtime-auction-bidding) | Real-time auctions scaled across instances with Redis Pub/Sub | NestJS, Socket.IO, PostgreSQL, Next.js, Docker |
+| [gymlink-fitness-search](https://github.com/HabibCodeMage/gymlink-fitness-search) | Fitness venue search with natural-language queries and recommendations | Next.js, NestJS |
+| [realtime-chat-app](https://github.com/HabibCodeMage/realtime-chat-app) | Real-time chat with JWT auth | Express, Socket.IO, MongoDB, Next.js |
 
 ## Work With Me
 
