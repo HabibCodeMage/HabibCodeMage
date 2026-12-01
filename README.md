@@ -90,10 +90,10 @@ Evaluations that catch wrong answers
 
 | Repo | What it is | Stack |
 |---|---|---|
-| [codebase-investigator-agent](https://github.com/HabibCodeMage/codebase-investigator-agent) | AI agent that answers questions about any public GitHub repo, grounded in files and line ranges, with an independent audit from a second model | Next.js, NestJS, Redis, LLM agents |
-| [realtime-auction-bidding](https://github.com/HabibCodeMage/realtime-auction-bidding) | Real-time auctions scaled across instances with Redis Pub/Sub | NestJS, Socket.IO, PostgreSQL, Next.js, Docker |
-| [gymlink-fitness-search](https://github.com/HabibCodeMage/gymlink-fitness-search) | Fitness venue search with natural-language queries and recommendations | Next.js, NestJS |
-| [realtime-chat-app](https://github.com/HabibCodeMage/realtime-chat-app) | Real-time chat with JWT auth | Express, Socket.IO, MongoDB, Next.js |
+| [codebase-investigator-agent](https://github.com/habibcodemage/codebase-investigator-agent) | AI agent that answers questions about any public GitHub repo, grounded in files and line ranges, with an independent audit from a second model | Next.js, NestJS, Redis, LLM agents |
+| [realtime-auction-bidding](https://github.com/habibcodemage/realtime-auction-bidding) | Real-time auctions scaled across instances with Redis Pub/Sub | NestJS, Socket.IO, PostgreSQL, Next.js, Docker |
+| [gymlink-fitness-search](https://github.com/habibcodemage/gymlink-fitness-search) | Fitness venue search with natural-language queries and recommendations | Next.js, NestJS |
+| [realtime-chat-app](https://github.com/habibcodemage/realtime-chat-app) | Real-time chat with JWT auth | Express, Socket.IO, MongoDB, Next.js |
 
 ## Work With Me
 
