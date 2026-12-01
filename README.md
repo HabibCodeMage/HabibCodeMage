@@ -6,8 +6,8 @@
 Lovable & Bolt apps to production · Claude agents & MCP · AI automation (FDE-style)
 
 [![Website](https://img.shields.io/badge/Website-habiburrehman.com-1f6feb?style=flat&logo=googlechrome&logoColor=white)](https://www.habiburrehman.com/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-dev--habib-0A66C2?style=flat)](https://www.linkedin.com/in/dev-habib/)
-[![Upwork](https://img.shields.io/badge/Upwork%20(Habib%20U.)-Top%20Rated%20Plus%20%C2%B7%20100%25%20JSS-14A800?style=flat&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~0134b141f43db9bf72)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-habibcodemage-0A66C2?style=flat)](https://www.linkedin.com/in/habibcodemage/)
+[![Upwork](https://img.shields.io/badge/Upwork%20(Habib%20U.)-Top%20Rated%20Plus%20%C2%B7%20100%25%20JSS-14A800?style=flat&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/habibcodemage)
 
 </div>
 
@@ -97,4 +97,4 @@ Evaluations that catch wrong answers
 
 ## Work With Me
 
-Send me your app link, your MVP idea or the workflow you want automated, and I'll reply with a technical plan and a fixed-price estimate: [Upwork](https://www.upwork.com/freelancers/~0134b141f43db9bf72) · [LinkedIn](https://www.linkedin.com/in/dev-habib/) · [habiburrehman.com](https://www.habiburrehman.com/)
+Send me your app link, your MVP idea or the workflow you want automated, and I'll reply with a technical plan and a fixed-price estimate: [Upwork](https://www.upwork.com/freelancers/habibcodemage) · [LinkedIn](https://www.linkedin.com/in/habibcodemage/) · [habiburrehman.com](https://www.habiburrehman.com/)
