@@ -2,12 +2,12 @@
 
 # Habib Ur Rehman
 
-**Senior AI Engineer · AI MVPs & SaaS · Claude Agents**<br>
-AI-built apps to production · Full-stack product engineering · AI automation (FDE-style)
+**Senior AI Engineer · AI Agents & SaaS MVPs · Next.js, Python, Claude**<br>
+Lovable & Bolt apps to production · Claude agents & MCP · AI automation (FDE-style)
 
 [![Website](https://img.shields.io/badge/Website-habiburrehman.com-1f6feb?style=flat&logo=googlechrome&logoColor=white)](https://www.habiburrehman.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-dev--habib-0A66C2?style=flat)](https://www.linkedin.com/in/dev-habib/)
-[![Upwork](https://img.shields.io/badge/Upwork-Top%20Rated%20Plus%20%C2%B7%20100%25%20JSS-14A800?style=flat&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~0134b141f43db9bf72)
+[![Upwork](https://img.shields.io/badge/Upwork%20(Habib%20U.)-Top%20Rated%20Plus%20%C2%B7%20100%25%20JSS-14A800?style=flat&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~0134b141f43db9bf72)
 
 </div>
 
