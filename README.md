@@ -49,7 +49,7 @@ Evaluations that catch wrong answers
 
 ## Selected Impact
 
-- **Freight marketplace (LoadBetter):** built the web platform, backend and the iOS and Android driver apps end to end, shipped to both stores with Expo EAS.
+- **Freight marketplace (LoadBetter):** full-stack engineer on the team that built the web platform, backend and iOS and Android driver apps, shipped to both app stores with Expo EAS.
 - **Creator monetization SaaS (Closer):** built from scratch on Next.js and Supabase with row-level security and Stripe Connect payouts to creators.
 - **Bilingual legal platform (Al Faris):** client, lawyer and admin portals with full Arabic RTL support, plus mobile apps on the App Store and Google Play.
 - **Long-term client delivery:** 870+ hours on one Upwork engagement with a 5-star review; Top Rated Plus with 100% Job Success.
